@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Moto G Stylus (2025) – Full Specs & Overview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #050608;
+      --card: #10131a;
+      --accent: #00c6ff;
+      --accent-soft: #00c6ff22;
+      --text: #f5f7ff;
+      --muted: #a5adbf;
+      --border: #1f2430;
+      --danger: #ff4b6b;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #182235 0, #050608 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 2.5rem 1.5rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.4rem;
+      letter-spacing: 0.04em;
+    }
+    header p {
+      margin-top: 0.75rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-inline: auto;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent-soft);
+      background: #050608aa;
+      color: var(--accent);
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto 3rem;
+      padding: 0 1.5rem 2rem;
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+      gap: 1.75rem;
+    }
+    @media (max-width: 900px) {
+      main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+    .card {
+      background: linear-gradient(145deg, #0b0f16, #121725);
+      border-radius: 1rem;
+      border: 1px solid var(--border);
+      padding: 1.5rem 1.4rem;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+    }
+    .card h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.75rem;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .pill {
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+      background: #050608aa;
+    }
+    .spec-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr);
+      gap: 0.75rem 1.25rem;
+      font-size: 0.9rem;
+    }
+    .spec-label {
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .spec-value {
+      color: var(--text);
+    }
+    .section {
+      margin-bottom: 1.4rem;
+    }
+    .section h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+      border-left: 3px solid var(--accent);
+      padding-left: 0.5rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 0.4rem;
+    }
+    ul li {
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    ul li::before {
+      content: "•";
+      color: var(--accent);
+      margin-right: 0.4rem;
+    }
+    .highlight {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .muted {
+      color: var(--muted);
+    }
+    .tag {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      margin-right: 0.4rem;
+      margin-bottom: 0.3rem;
+    }
+    .summary-list li {
+      color: var(--text);
+    }
+    .summary-list li span {
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: block;
+      margin-top: 0.1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 0 1.5rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    footer span {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">
+      <span>2025</span>
+      <span>•</span>
+      <span>Moto G Stylus – Specs & Overview</span>
+    </div>
+    <h1>Moto G Stylus (2025)</h1>
+    <p>
+      A mid‑range Android 15 phone with a bright 120Hz pOLED display, big battery, stylus‑friendly UX,
+      and premium touches like IP68 and vegan leather.
+    </p>
+  </header>
+
+  <main>
+    <!-- LEFT COLUMN: SUMMARY & EXPERIENCES -->
+    <section class="card">
+      <h2>Overview</h2>
+      <div class="pill-row">
+        <div class="pill">Android 15</div>
+        <div class="pill">Snapdragon 6 Gen 3</div>
+        <div class="pill">6.7" pOLED • 120Hz</div>
+        <div class="pill">5000 mAh • 68W + 15W wireless</div>
+        <div class="pill">256GB + microSD up to 1TB</div>
+        <div class="pill">IP68 • Vegan leather</div>
+      </div>
+
+      <div class="section">
+        <h3>Key strengths</h3>
+        <ul class="summary-list">
+          <li>
+            Big, sharp <span class="highlight">6.7" pOLED Super HD+</span> display with 120Hz adaptive refresh and
+            up to 3000‑nit peak brightness.
+            <span>Great for outdoor use, media, and smooth scrolling.</span>
+          </li>
+          <li>
+            <span class="highlight">Snapdragon 6 Gen 3</span> with 8GB RAM for solid everyday performance and light gaming.
+            <span>Comfortable for social, productivity, and multitasking.</span>
+          </li>
+          <li>
+            <span class="highlight">5000 mAh battery</span> rated up to 40 hours, plus 68W fast charging and 15W wireless charging.
+            <span>Long‑lasting with modern charging options.</span>
+          </li>
+          <li>
+            <span class="highlight">256GB storage</span> with microSD support up to 1TB.
+            <span>Plenty of room for apps, photos, and media.</span>
+          </li>
+          <li>
+            Premium feel with <span class="highlight">vegan leather</span>, IP68 rating, and dual stereo speakers with Dolby Atmos.
+            <span>More refined than typical mid‑range phones.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Who it’s for</h3>
+        <ul>
+          <li>Users who want a large, bright display for media and everyday use.</li>
+          <li>People who value long battery life and fast charging.</li>
+          <li>Stylus and gesture fans who like Motorola’s productivity features.</li>
+          <li>Anyone wanting premium touches (IP68, vegan leather) at a mid‑range price.</li>
+          <li>Users who need expandable storage and dual SIM flexibility.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h3>Experiences & Moto UX</h3>
+        <p class="muted">Moto’s software adds convenience, security, and personalization on top of Android 15.</p>
+        <p style="margin-top:0.5rem;">
+          <span class="tag">Personalize</span>
+          Themes, wallpapers, layout, fonts, colors, icon shapes, display size & text, sounds, dark mode.
+        </p>
+        <p>
+          <span class="tag">Display</span>
+          Attentive display, lock screen options.
+        </p>
+        <p>
+          <span class="tag">Gestures</span>
+          Quick capture, fast torch, three‑finger screenshot, flip for DND, pick up to silence, lift to unlock,
+          swipe to split, quick launch, sidebar.
+        </p>
+        <p>
+          <span class="tag">Moto Secure</span>
+          Secure folder, phishing detection, auto lock, network protection, lock screen security, PIN pad scramble,
+          privacy dashboard, security & privacy, permission manager, privacy controls.
+        </p>
+        <p>
+          <span class="tag">Play</span>
+          Media controls, games, Dolby Atmos.
+        </p>
+        <p>
+          <span class="tag">Tips</span>
+          Take a tour, “What’s new in Android 15”.
+        </p>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN: RAW SPECS -->
+    <section class="card">
+      <h2>Specifications</h2>
+
+      <div class="section">
+        <h3>Performance</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Operating System</div>
+          <div class="spec-value">Android™ 15</div>
+
+          <div class="spec-label">Processor</div>
+          <div class="spec-value">Snapdragon® 6 Gen 3 Mobile Platform</div>
+
+          <div class="spec-label">RAM</div>
+          <div class="spec-value">8GB LPDDR4X (varies by market)</div>
+
+          <div class="spec-label">Internal Storage</div>
+          <div class="spec-value">256GB UMCP (user‑available storage is less)</div>
+
+          <div class="spec-label">Memory Card</div>
+          <div class="spec-value">microSD card up to 1TB</div>
+
+          <div class="spec-label">Security</div>
+          <div class="spec-value">On‑screen fingerprint reader, Face Unlock, ThinkShield</div>
+
+          <div class="spec-label">Sensors</div>
+          <div class="spec-value">
+            Proximity, Ambient Light, Accelerometer, Gyroscope, SAR sensor, Sensor Hubbr, Magnetometer (e‑Compass)
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Battery</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Battery Size</div>
+          <div class="spec-value">5000 mAh</div>
+
+          <div class="spec-label">Battery Life</div>
+          <div class="spec-value">Up to 40 hours</div>
+
+          <div class="spec-label">Charging</div>
+          <div class="spec-value">
+            68W device charging capable (Motorola TurboPower required), 15W wireless charging
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Display</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Size</div>
+          <div class="spec-value">6.7" pOLED</div>
+
+          <div class="spec-label">Resolution</div>
+          <div class="spec-value">Super HD+ (2712 × 1220), 446 ppi</div>
+
+          <div class="spec-label">Screen‑to‑Body Ratio</div>
+          <div class="spec-value">93.66%</div>
+
+          <div class="spec-label">Technology</div>
+          <div class="spec-value">
+            AMOLED, 10‑bit (over a billion shades of color), adaptive refresh rates up to 120Hz, HDR peak brightness 3000 nits
+          </div>
+
+          <div class="spec-label">Aspect Ratio</div>
+          <div class="spec-value">20:9</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Design</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Dimensions</div>
+          <div class="spec-value">162.15 × 78 × 8 mm</div>
+
+          <div class="spec-label">Body</div>
+          <div class="spec-value">Vegan leather</div>
+
+          <div class="spec-label">Weight</div>
+          <div class="spec-value">191 g</div>
+
+          <div class="spec-label">Ports</div>
+          <div class="spec-value">USB Type‑C (USB 2.0)</div>
+
+          <div class="spec-label">IP Rating</div>
+          <div class="spec-value">IP68</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Audio</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Speakers</div>
+          <div class="spec-value">Dual stereo speakers, Dolby Atmos®</div>
+
+          <div class="spec-label">Headphone Jack</div>
+          <div class="spec-value">USB Type‑C (no 3.5mm jack)</div>
+
+          <div class="spec-label">Microphones</div>
+          <div class="spec-value">2</div>
+
+          <div class="spec-label">FM Radio</div>
+          <div class="spec-value">No</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Connectivity</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Networks</div>
+          <div class="spec-value">
+            5G: sub‑6<br />
+            4G: LTE<br />
+            3G: WCDMA<br />
+            2G: GSM
+          </div>
+
+          <div class="spec-label">Bluetooth</div>
+          <div class="spec-value">Bluetooth® 5.4</div>
+
+          <div class="spec-label">NFC</div>
+          <div class="spec-value">Yes</div>
+
+          <div class="spec-label">Wi‑Fi</div>
+          <div class="spec-value">
+            Wi‑Fi 802.11 a/b/g/n/ac/ax (2.4 GHz / 5 GHz / 6 GHz), Wi‑Fi 6, Wi‑Fi hotspot
+          </div>
+
+          <div class="spec-label">SIM</div>
+          <div class="spec-value">Dual SIM (1 nano SIM + eSIM)</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Voice & Assistant</h3>
+        <div class="spec-grid">
+          <div class="spec-label">Voice Control</div>
+          <div class="spec-value">Google Assistant</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Moto G Stylus (2025) – <span>spec sheet & overview</span>. Layout and styling can be customized to match your brand or store.
+  </footer>
+</body>
+</html>
